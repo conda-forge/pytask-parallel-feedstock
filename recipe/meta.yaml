@@ -1,5 +1,5 @@
 {% set name = "pytask-parallel" %}
-{% set version = "0.5.5" %}
+{% set version = "0.6.0" %}
 
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/pytask_parallel-{{ version }}.tar.gz
-  sha256: 50af5e3733d60ae41a38c2294e52572c19154a10e97b8858f107e3a4afd07a47
+  sha256: ce1d4276bfdc6d6319e6095fd1e37d47d5f82bab994aebb6b74a479066fe1a2c
 
 build:
   number: 0
