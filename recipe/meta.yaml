@@ -27,7 +27,7 @@ requirements:
     - cloudpickle
     - loky
     - pluggy >=1.0.0
-    - pytask >=0.5.2
+    - pytask >=0.7.1
     - python >={{ python_min }}
     - rich
 
